@@ -1,1 +1,1 @@
-Hello, World!
+During the first meeting, we were trying to organise a Github repository to collaborate on. After a couple other repositories, we finally added a space for meeting records/wikis like this one.
