@@ -5,4 +5,4 @@
 * Talking and chatting to get to know everyone
 * Creating Github repositories and making wikis
 * Andy created a new Lichess account for us to access the Lichess API
-* Zitian found some videos to start us off with coding a chess bot
+* Zitian found some videos and other online resources to start us off with coding a chess bot
