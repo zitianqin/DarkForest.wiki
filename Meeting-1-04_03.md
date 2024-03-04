@@ -1,4 +1,8 @@
-During the first meeting, we were trying to organise a Github repository to collaborate on. After a couple other repositories, we finally added a space for meeting records/wikis like this one.
 Discussion points of the project:
 * Testing: we can test our bot, throughout the project, through Lichess as Lichess has a feature to create bots
 * Potential improvements to algorithm: changing or making our own heuristic evaluation function, trialling and reviewing
+Things done during meeting:
+* Talking and chatting to get to know everyone
+* Creating Github repositories and making wikis
+* Andy created a new Lichess account for us to access the Lichess API
+* Zitian found some videos to start us off with coding a chess bot
